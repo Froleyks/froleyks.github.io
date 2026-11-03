@@ -305,6 +305,7 @@ filtered_bibtex_keywords:
     poster,
     preview,
     selected,
+    short,
     slides,
     supp,
     talk,

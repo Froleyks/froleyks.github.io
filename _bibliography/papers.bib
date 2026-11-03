@@ -10,6 +10,7 @@
   award = {Received the CAV 2026 Distinguished Paper Award; 8 of 319 total submissions received this distinction.},
   award_name = {Distinguished Paper},
   pdf = {Froleyks et al. - 2026 - Liveness Proofs for Hardware Model Checking.pdf},
+  short = {cav26},
   talk = {liveness/liveness.html},
   selected={true}
 }
@@ -32,7 +33,8 @@
   doi       = {10.4230/LIPIcs.SAT.2026.40},
   abstract  = {The propositional satisfiability (SAT) solver Kissat supports a relatively narrow feature set in favor of bare-metal performance and targeted improvements to core solving techniques, which helped it dominate the International SAT Competition since 2024. However, many applications rely on advanced SAT solver features such as incremental interaction schemes, finding direct consequences of assumed literals, or expressive proof logging that allows for real-time checking. This system description reports on how we successfully adapted Kissat's award-winning techniques to the full-featured incremental SAT solver CaDiCaL, including clausal congruence closure, clausal equivalence sweeping, and bounded variable addition. The main challenge was to support efficient linear proof production with hints. We further extended CaDiCaL's API to extract implied literals under assumptions and applied advanced deterministic scheduling of inprocessing based on the ticks metric for approximating cache line accesses. Experiments confirm the benefits of these efforts.},
   keywords  = {Incremental SAT, CaDiCaL, SAT Solver},
-  pdf       = {https://drops.dagstuhl.de/storage/00lipics/lipics-vol377-sat2026/LIPIcs.SAT.2026.40/LIPIcs.SAT.2026.40.pdf}
+  pdf       = {https://drops.dagstuhl.de/storage/00lipics/lipics-vol377-sat2026/LIPIcs.SAT.2026.40/LIPIcs.SAT.2026.40.pdf},
+  short = {sat26}
 }
 
 @inproceedings{FroleyksCertifaiger,
@@ -45,6 +47,7 @@
   address = {Lisbon, Portugal},
   abstract = {Certificates are machine-checkable witnesses that help increase confidence in verification results by providing independently verifiable evidence beyond a simple yes/no answer. In this short paper, we present two certificate checkers for hardware model checking, Certifaiger and Cerbtora, which target bit-level and word-level verification of hardware designs, respectively. Certifaiger has been adopted in recent editions of the Hardware Model Checking Competition, but not described in the literature before. Cerbtora extends the same theoretical framework to the word level, in which certificates are expressed in the same modeling language as the design under test and are validated using efficient automated reasoning engines. We describe the architecture and main components of both tools and evaluate them on competition benchmarks.},
   pdf = {Froleyks et al. - 2026 - Hardware Model Checking Certification with Certifaiger and Cerbtora.pdf},
+  short = {ijcar26},
   talk = {cerbtora/cerbtora.html}
 }
 
@@ -57,7 +60,8 @@
   publisher = {Springer},
   address = {Tokyo, Japan},
   abstract = {Model checking is a powerful automated reasoning technique for verifying hardware designs, ensuring that they function correctly before deployment. However, modern model checkers are complex software systems with hundreds of thousands of lines of code, making them prone to errors. To increase confidence in verification results, recent efforts in hardware verification focus on requiring model checkers to produce machine-checkable proofs according to a standardized format that can be independently validated. Yet, implementing proof generation across different verification algorithms presents a unique challenge. In hardware model checking, constraints play an essential role, as they encode assumptions about the environment and help simplify analysis. This paper addresses the challenge by developing a certification approach that ensures verification results remain trustworthy when constraints are present. We introduce certificate generation methods for three classes of constraints that can be extracted from the models. Furthermore, to support a broader range of constraints and more complex reset logic for industrial use, we also provide alternative Quantified Boolean Formula checks in the proof format with a single quantifier alternation.  Lastly, we present a certificate generation method for k-induction with uniqueness constraints, an important model checking technique. We implement these in a certification toolkit, and provide empirical evaluation on competition benchmarks, demonstrating their effectiveness.},
-  pdf = {Froleyks et al. - 2025 - Certifying constraints in hardware model checking.pdf}
+  pdf = {Froleyks et al. - 2025 - Certifying constraints in hardware model checking.pdf},
+  short = {fm26}
 }
 
 @phdthesis{froleyks2025deep,
@@ -68,6 +72,7 @@
   school={Johannes Kepler Universit{\"a}t Linz},
   url = {https://epub.jku.at/obvulihs/content/titleinfo/12426345},
   pdf = {Deep integration of SAT solving and model checking.pdf},
+  short = {phd},
   abstract = {Once just considered the archetypal intractable problem, Boolean satisfiability (SAT) has flourished into one of the most effective tools for automated reasoning. One of its most successful applications is model checking, where SAT solvers are used to verify the correctness of systems by checking whether certain properties hold. This thesis investigates how to deepen the integration between SAT solving and model checking to improve performance and increase trust in the results. We begin by presenting the state-of-the-art incremental SAT solver CaDiCaL 2.0. We extend its assumption-based interface with clause assumptions, and demonstrate how this enhancement accelerates IC3-based model checking. Building on CaDiCaL, we introduce a new backbone extraction tool, CadiBack. A formula’s backbone—the set of literals true in every satisfying assignment—can benefit various SAT-based applications, including verification, state space approximation, and fault localization. As part of this work, we present a polynomial-time backbone extraction algorithm and evaluate it as a preprocessor for CadiBack. Additionally, we formalize ternary simulation through the lens of abstract interpretation and propose a technique to improve accuracy using backbone extraction. We then address how to achieve a similar level of trust in model checking as is commonly vested in SAT solvers. To this end, we develop a certification approach for hardware model checking. Specifically, we present certificate constructions for the preprocessing techniques of phase abstraction and constraint extraction. Our efforts culminate in the Hardware Model Checking Competition 2024, which marks the introduction of mandatory certificates for all participating tools. The results convincingly show the practical efficiency and effectiveness of our approach. Finally, this thesis further explores competitions as a scientific method for advancing solver technology. Drawing on the author’s experience co-organizing several SAT and hardware model checking competitions, we examine what insights into solver innovation can be gained from these events.},
   selected={true}
 }
@@ -90,6 +95,7 @@
   keywords = {froleyks},
   timestamp = {Tue, 05 Aug 2025 22:38:31 +0200},
   pdf = {Froleyks et al. - 2025 - Introducing certificates to the hardware model checking competition.pdf},
+  short = {cav25},
   file = {/home/froleyks/Zotero/storage/28JMSU2E/Froleyks et al. - 2025 - Introducing certificates to the hardware model checking competition.pdf},
   selected={true}
 }
@@ -105,6 +111,7 @@
   abstract = {We extend the well-established assumption-based interface of incremental SAT solvers to clauses, allowing the addition of a temporary clause that has the same lifespan as literal assumptions. Our approach is efficient and easy to im- plement in modern CDCL-based solvers. Compared to previous approaches, it does not come with any memory overhead and does not slow down the solver due to disabled activation literals, thus eliminating the need for algorithms like IC3 to restart the SAT solver. All clauses learned under literal and clause assumptions are safe to keep and not implicitly invalidated for containing an activation literal. These changes increase the quality of learned clauses, resulting in better generalization for IC3. We implement the extension in the SAT solver CaDiCaL and evaluate it with the IC3 implementation in the model checker ABC. Our experiments on the benchmarks from a recent hardware model checking competition show a speedup for the average SAT call and a reduction in number of calls per verification instance, resulting in a substantial improvement in model checking time.},
   keywords = {froleyks},
   pdf = {Froleyks and Biere - 2021 - Single clause assumption without activation literals to speed-up IC3.pdf},
+  short = {fmcad21},
   file = {/home/froleyks/Zotero/storage/RN89LNE7/Froleyks and Biere - 2021 - Single clause assumption without activation literals to speed-up IC3.pdf},
   selected={true}
 }
@@ -121,6 +128,7 @@
   abstract = {The SAT solver CaDiCaL provides a rich feature set with a clean library interface. It has been adopted by many users, is well documented and easy to extend due to its effective testing and debugging infrastructure. In this tool paper we give a high-level introduction into the solver architecture and then go briefly over implemented techniques. We describe basic features and novel advanced usage scenarios. Experiments confirm that CaDiCaL despite this flexibility has state-of-the-art performance both in a stand-alone as well as incremental setting.},
   keywords = {froleyks},
   pdf = {Biere et al. - 2024 - CaDiCaL 2.0.pdf},
+  short = {cav24},
   file = {/home/froleyks/Zotero/storage/P37FWFAC/Biere et al. - 2024 - CaDiCaL 2.0.pdf},
   selected={true}
 }
@@ -139,6 +147,7 @@
   abstract = {Certification helps to increase trust in formal verification of safety-critical systems which require assurance on their correctness. In hardware model checking, a widely used formal verification technique, phase abstraction is considered one of the most commonly used preprocessing techniques. We present an approach to certify an extended form of phase abstraction using a generic certificate format. As in earlier works our approach involves constructing a witness circuit with an inductive invariant property that certifies the correctness of the entire model checking process, which is then validated by an independent certificate checker. We have implemented and evaluated the proposed approach including certification for various preprocessing configurations on hardware model checking competition benchmarks. As an improvement on previous work in this area, the proposed method is able to efficiently complete certification with an overhead of a fraction of model checking time.},
   keywords = {froleyks},
   pdf = {Froleyks et al. - 2024 - Certifying phase abstraction.pdf},
+  short = {ijcar24},
   file = {/home/froleyks/Zotero/storage/GUTJEJ8L/Froleyks et al. - 2024 - Certifying phase abstraction.pdf},
   selected={true}
 }
@@ -154,6 +163,7 @@
   abstract = {The SAT Competitions constitute a well-established series of yearly open international algorithm implementation competitions, focusing on the Boolean satisfiability (or propositional satisfiability, SAT) problem. In this article, we provide a detailed account on the 2020 instantiation of the SAT Competition, including the new competition tracks and benchmark selection procedures, overview of solving strategies implemented in top-performing solvers, and a detailed analysis of the empirical data obtained from running the competition.},
   keywords = {froleyks},
   pdf = {Froleyks et al. - 2021 - SAT competition 2020.pdf},
+  short = {aij21},
   file = {/home/froleyks/Zotero/storage/3RJVLDWU/Froleyks et al. - 2021 - SAT competition 2020.pdf}
 }
 
@@ -173,6 +183,7 @@
   keywords = {froleyks},
   timestamp = {Thu, 06 Jul 2023 16:36:39 +0200},
   pdf = {Balyo and Froleyks - 2021 - AI assisted design of sokoban puzzles using automated planning.pdf},
+  short = {artsit21},
   file = {/home/froleyks/Zotero/storage/NFC9H9M4/Balyo and Froleyks - 2021 - AI assisted design of sokoban puzzles using automated planning.pdf}
 }
 
@@ -188,6 +199,7 @@
   abstract = {The state-of-the-art to combinational equivalence checking is based on SAT sweeping. It recursively establishes equivalence of internal nodes of two circuits to prove equivalence of their outputs. The approach follows the topological order from inputs to outputs and makes use of simulation to refine the set of potentially equivalent nodes to reduce the number of SAT solver queries. This non-uniform hybrid reasoning, using both the circuit structure and a clausal encoding, is complex to orchestrate. In earlier work, clausal encoding was avoided using a dedicated circuit-aware SAT solver. Instead, we propose to perform SAT sweeping directly on the clausal encoding of the complete equivalence checking problem within the SAT solver, but again relying on a second, dedicated, internal SAT solver. Both SAT solvers work on a clausal representation. This allows to transparently make use of all the advanced reasoning capabilities of the SAT solver, particularly pre- and inprocessing techniques.},
   keywords = {froleyks},
   pdf = {Biere et al. - 2024 - Clausal equivalence sweeping.pdf},
+  short = {fmcad24},
   file = {/home/froleyks/Zotero/storage/2XEQB2NA/Biere et al. - 2024 - Clausal equivalence sweeping.pdf}
 }
 
@@ -208,6 +220,7 @@
   timestamp    = {Mon, 03 Mar 2025 21:04:41 +0100},
   biburl       = {https://dblp.org/rec/conf/fmcad/FroleyksYB23.bib},
   pdf          = {Froleyks et al. - 2023 - BIG Backbones.pdf},
+  short = {fmcad23},
   bibsource    = {dblp computer science bibliography, https://dblp.org}
 }
 
@@ -223,6 +236,7 @@
   abstract = {Our recently proposed certification framework for bit-level k-induction-based model checking has been shown to be quite effective in increasing the trust of verification results even though it partially involved quantifier reasoning. In this paper we show how to simplify the approach by assuming reset functions to be stratified. This way it can be lifted to word-level and in principle to other theories where quantifier reasoning is difficult. Our new method requires six simple SAT checks and one polynomial-time check, allowing certification to remain in co-NP while the previous approach required five SAT checks and one QBF check. Experimental results show a substantial performance gain for our new approach. Finally, we present and evaluate our new tool Certifaiger-wl which is able to certify k-induction-based word-level model checking.},
   keywords = {froleyks},
   pdf = {Yu et al. - 2022 - Stratified certification for k-Induction.pdf},
+  short = {fmcad22},
   file = {/home/froleyks/Zotero/storage/TJ7TS38W/Yu et al. - 2022 - Stratified certification for k-Induction.pdf}
 }
 
@@ -238,6 +252,7 @@
   abstract = {In this paper, we revisit and formalize temporal decomposition, as one of the most basic, widely-used and effective preprocessing techniques in hardware model checking. The main contribution is a certification framework for hardware model checking using temporal decomposition. Our approach enables generation of a single inductive invariant in a compositional way using inductive invariant certificates provided by existing certifying model checkers on the result of preprocessing a model through temporal decomposition. We implement and evaluate the method on hardware model checking competition benchmarks. The experiments confirm the effectiveness of temporal decomposition. The proposed certification approach makes it feasible to generate a generic proof for model checking and preprocessing.},
   keywords = {froleyks},
   pdf = {Yu et al. - 2023 - Towards compositional hardware model checking certification.pdf},
+  short = {fmcad23b},
   file = {/home/froleyks/Zotero/storage/IZKEZ3WM/Yu et al. - 2023 - Towards compositional hardware model checking certification.pdf}
 }
 
@@ -255,6 +270,7 @@
   abstract = {Many practical applications of satisfiability solving employ multiple steps to encode an original problem formulation into conjunctive normal form. Often circuits are used as intermediate representation before encoding those circuits into clausal form. These circuits however might contain redundant isomorphic sub-circuits. If blindly translated into clausal form, this redundancy is retained and increases solving time unless specific preprocessing algorithms are used. Furthermore, such redundant sub-formula structure might only emerge during solving and needs to be addressed by inprocessing. This paper presents a new approach which extracts gate information from the formula and applies congruence closure to match and eliminate redundant gates. Besides new algorithms for gate extraction, we also describe previous unpublished attempts to tackle this problem. Experiments focus on the important problem of combinational equivalence checking for hardware designs and show that our new approach yields a substantial gain in CNF solver performance.},
   keywords = {froleyks},
   pdf = {Biere et al. - 2024 - Clausal Congruence Closure.pdf},
+  short = {sat24},
   file = {/home/froleyks/Zotero/storage/WTLENVRV/Biere et al. - 2024 - Clausal congruence closure.pdf}
 }
 
@@ -271,6 +287,7 @@
   abstract = {The virtual SAT Solver Museum is an effort towards preserving historical SAT solvers, by collecting and porting their source code to modern compilers and evaluating them on representative benchmark sets on the same hardware. This allows us to compare historic and modern solvers in the same environment. Our results clearly show a remarkable improvement of SAT solver performance in the last 30 years.},
   keywords = {froleyks},
   pdf = {Biere et al. - 2023 - The SAT museum.pdf},
+  short = {pos23},
   file = {/home/froleyks/Zotero/storage/JQBQ9CZC/Biere et al. - 2023 - The SAT museum.pdf}
 }
 
@@ -286,6 +303,7 @@
   abstract = {The backbone of a satisfiable formula is the set of literals that are true in all its satisfying assignments. Backbone computation can improve a wide range of SAT-based applications, such as verification, fault localization and product configuration. In this tool paper, we introduce a new backbone extraction tool called CadiBack. It takes advantage of unique features available in our state-of-the-art SAT solver CaDiCaL including transparent inprocessing and single clause assumptions, which have not been evaluated in this context before. In addition, CaDiCaL is enhanced with an improved algorithm to support model rotation by utilizing watched literal data structures. In our comprehensive experiments with a large number of benchmarks, CadiBack solves 60\% more instances than the state-of-the-art backbone extraction tool MiniBones. Our tool is thoroughly tested with fuzzing, internal correctness checking and cross-checking on a large benchmark set. It is publicly available as open source, well documented and easy to extend.},
   keywords = {froleyks},
   pdf = {Biere et al. - 2023 - CadiBack Extracting backbones with CaDiCaL.pdf},
+  short = {sat23},
   file = {/home/froleyks/Zotero/storage/ICVR2T7J/Biere et al. - 2023 - CadiBack Extracting backbones with CaDiCaL.pdf}
 }
 
@@ -302,6 +320,7 @@
   bibsource = {dblp computer science bibliography, https://dblp.org},
   keywords = {froleyks},
   pdf = {Froleyks and Balyo - 2017 - Using an algorithm portfolio to solve sokoban.pdf},
+  short = {socs17},
   timestamp = {Mon, 18 Dec 2023 16:58:34 +0100}
 }
 
@@ -319,6 +338,7 @@
   keywords = {froleyks},
   timestamp = {Tue, 13 Aug 2024 08:06:44 +0200},
   pdf = {Froleyks et al. - 2019 - PASAR - planning as satisfiability with abstraction refinement.pdf},
+  short = {socs19},
   file = {/home/froleyks/Zotero/storage/M3UBI3LC/Froleyks et al. - 2019 - PASAR - planning as satisfiability with abstraction refinement.pdf}
 }
 
@@ -332,6 +352,7 @@
   abstract = {We introduce a formalization of ternary simulation as abstract interpretation along with a widening operator to speed up convergence. With the same goal, we present a subsumption algorithm that can determine termination earlier than the usual approach using hash sets. Additionally, we introduce a narrowing operator that utilizes recent advances in backbone extraction, allowing to increase the overapproximation precision in simulation at any time. The experiments evaluate the presented techniques in the context of hardware model checking.},
   keywords = {froleyks},
   pdf = {Froleyks et al. - 2024 - Ternary simulation as abstract interpretation (work in progress).pdf},
+  short = {mbmv24},
   file = {/home/froleyks/Zotero/storage/KVI4K5SQ/Froleyks et al. - 2024 - Ternary simulation as abstract interpretation (work in progress).pdf}
 }
 
@@ -409,6 +430,7 @@ booktitle = {Formal Methods in Computer-Aided Design, {{FMCAD}}},
   pages        = {8--10},
   editor       = {Marijn Heule and Markus Iser and Matti J{\"a}rvisalo and Martin Suda},
   pdf          = {BiereFallerFazekasFleuryFroleyksPollitt-SAT-Competition-2024-solvers.pdf},
+  short = {satcomp24},
   file = {BiereFallerFazekasFleuryFroleyksPollitt-SAT-Competition-2024-solvers.pdf},
   keywords     = {tec},
   abstract = {In this short system description we describe our three sequential SAT solvers CaDiCaL, IsaSAT and Kissat submitted to the main track of the SAT competition 2024 as well as an update to Gimsatul submitted to the parallel track.}
@@ -442,6 +464,7 @@ booktitle = {Formal Methods in Computer-Aided Design, {{FMCAD}}},
   note         = {Bachelor's Thesis},
   url          = {https://ae.iti.kit.edu/english/3246.php},
   pdf          = {bachelorarbeit.pdf},
+  short = {bsc},
   file = {/home/froleyks/froleyks.github.io/assets/pdf/bachelorarbeit.pdf},
   abstract = {The game of Sokoban is an interesting platform for algorithm research. It is hard for humans and computers alike. Even with its simple rules and small average level sizes there are levels that take a lot of computation for all known algorithms. In this thesis we will combine different Sokoban solvers with different domain specific enhancements into one portfolio. This portfolio can then be run in parallel on one problem until one solver finds a solution. Additionally the solvers in the portfolio can exchange data to speed up computation. We will validate the approach of algorithm portfolios for designing a parallel Sokoban solver.}
 }
@@ -458,6 +481,7 @@ booktitle = {Formal Methods in Computer-Aided Design, {{FMCAD}}},
   note         = {Master's Thesis},
   url          = {https://ae.iti.kit.edu/english/3969.php},
   pdf          = {MA_froleyks_PASAR.pdf},
+  short = {msc},
   file = {Deep integration of SAT solving and model checking.pdf},
   abstract = {We present a new algorithm for the satisficing (non-optimal) classical planning prob- lem. The presented planner participated in the Sparkle Planning Challenge 2019 and won a considerable share (22.13\%) of the first prize. We combine SAT-based planning with forward state space search using the principles of counterexample-guided abstraction refinement (CEGAR). A state-of-the-art SAT solver is used to solve an abstraction of the planning task at hand. As an abstraction, we use an incomplete encoding where interference between actions is ignored. With a graph-theoretic test we determine whether the solution found by the SAT solver can be directly transformed into a plan. If it can be transformed, we realize an encoding allowing the application of many actions in parallel (exist-step semantics) in a very compact manner, without imposing a fixed order on the actions. If the transformation is not possible, we use the solution to define a heuristic function that is used during a state space search. If the search fails to find a plan within a very short timeout, the abstraction is refined. To increase the synergy between SAT solving and forward search, both can learn new actions and add them to the problem. This allows the SAT solver to make big jumps in the search space, while the forward search benefits from the SAT solver’s ability to solve combinatorially hard problems. Using benchmark domains from recent international planning competitions, we com- pare our approach with various state-of-the-art planners from the fields of SAT-based planning and heuristic search. On almost all tested domains we can match the per- formance of the best tested solvers and on some domains we outperform the entire competition.}
 }
