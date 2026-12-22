@@ -2,7 +2,7 @@
 layout: page
 title: software
 permalink: /projects/
-description: 
+description:
 nav: true
 nav_order: 4
 display_categories: [Model Checking, SAT]
