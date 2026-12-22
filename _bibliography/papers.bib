@@ -1,3 +1,16 @@
+@inproceedings{NezamabadiCaketaiger,
+  title = {Caketaiger: A Verified Certificate Checker for Hardware Model Checking},
+  booktitle = {Tools and Algorithms for the Construction and Analysis of Systems - 33rd International Conference, {TACAS} 2027, Held as Part of {ETAPS} 2027, Copenhagen, Denmark, April 10--15, 2027, Proceedings},
+  author = {Nezamabadi, Daniel and Froleyks, Nils and Myreen, Magnus O. and Tan, Yong Kiam and Yu, Emily},
+  year = {2027},
+  series = {Lecture Notes in Computer Science},
+  publisher = {Springer},
+  address = {Copenhagen, Denmark},
+  note = {To appear},
+  abstract = {Model checkers can produce certificates, shifting trust from the model checker itself to a simpler certificate checker. Safety certificates are already required in the bit-level track of the Hardware Model Checking Competition (HWMCC), where they are checked by Certifaiger, a certificate checker written in C++. However, to certify a wider range of results, such as liveness properties, certificate formats must become more complex, making them more prone to soundness issues and implementation bugs. We address both issues with Caketaiger, a formally verified certificate checking tool for hardware model checking, which can be used as a drop-in replacement for Certifaiger. We proved the soundness of the HWMCC certificate format in HOL4, including an extension to multi-signal liveness that completes coverage of all properties expressible in AIGER, the standard format for describing bit-level circuits. To rule out implementation bugs, we implemented and verified Caketaiger in CakeML, with correctness guarantees that extend through CakeML's verified compiler down to machine code. We have validated Caketaiger on the HWMCC benchmarks, showing that in end-to-end checking it outperforms both Certifaiger and a verified PVS-based liveness checker.},
+  short = {tacas27}
+}
+
 @inproceedings{FroleyksLiveness,
   title = {Liveness Proofs for Hardware Model Checking},
   booktitle = {Computer Aided Verification - 38th International Conference, {CAV} 2026, Lisbon, Portugal, July 26--29, 2026, Proceedings, Part {I}},
