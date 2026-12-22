@@ -6,7 +6,7 @@
     - name: Year of Birth
       value: 1995
     - name: Institution
-      value: KU Leuven, Belgium
+      value: Axiom Math
     - name: Email
       value: nfroleyks@gmail.com
     - name: Languages
@@ -15,9 +15,12 @@
 - title: Experience
   type: time_table
   contents:
+    - title: Researcher
+      institution: Axiom Math
+      year: 2026 –
     - title: Postdoctoral Researcher
       institution: Prof. Bogaerts — KU Leuven, Belgium
-      year: 2025 –
+      year: 2025 – 2026
     - title: University Assistant
       institution: Prof. Biere — Johannes Kepler University Linz, Austria
       year: 2020 – 2025

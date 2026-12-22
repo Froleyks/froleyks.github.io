@@ -1,0 +1,181 @@
+\documentclass[9pt,a4paper]{extarticle}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,left=.75in,right=.75in,top=.75in,bottom=.7in,headheight=12pt,headsep=.35in,footskip=.35in]{geometry}
+\usepackage{xcolor,fancyhdr,enumitem}
+\definecolor{link}{rgb}{0.05,0.05,0.5}
+\usepackage[colorlinks,allcolors=link,pdftitle={Nils Froleyks - CV},pdfauthor={Nils Froleyks}]{hyperref}
+\urlstyle{same}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\newcommand{\cvdate}{December 2026}
+\pagestyle{fancy}\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\lhead{\textit{Nils Froleyks}}\rhead{\textit{\cvdate}}\cfoot{\thepage}
+
+\newcommand{\cvsection}[1]{\par\addvspace{8.5pt}{\large\bfseries\MakeUppercase{#1}\par}\nobreak\vspace{2.5pt}\hrule height .4pt\nobreak\vspace{5.5pt}}
+% \entry{bold title}{plain suffix}{date}
+\newcommand{\entry}[3]{\par\textbf{#1}#2\hfill#3\par\nobreak}
+\newcommand{\gap}{\par\vspace{4.5pt}}
+\newcommand{\agap}{\par\vspace{2pt}}
+\newcommand{\me}{\textbf{Nils Froleyks}}
+\newlist{pubs}{enumerate}{1}
+\setlist[pubs]{label={[\arabic*]},leftmargin=2.3em,labelsep=.5em,itemsep=0pt,parsep=0pt,topsep=0pt}
+
+\begin{document}
+\thispagestyle{empty}
+\enlargethispage{12pt}
+{\Large\bfseries Nils Froleyks\par}\vspace{2pt}
+Axiom Math\\
+\href{mailto:nfroleyks@gmail.com}{nfroleyks@gmail.com} ---
+\href{https://scholar.google.com/citations?user=FOLbe5kAAAAJ&hl=en}{Google Scholar} ---
+\href{https://github.com/Froleyks}{GitHub}
+
+\cvsection{Research Interests}
+Certification, Artificial Intelligence, Automated Reasoning, Hardware Verification, and Planning.\gap
+Using formal proofs as a principled way to bridge Artificial Intelligence and Automated Reasoning at scale.
+
+\cvsection{Experience}
+\entry{Researcher}{}{2026 -- Present}
+\href{https://axiommath.ai}{Axiom Math}\\
+Combining generative AI with formal reasoning.
+\gap
+\entry{Postdoctoral Researcher}{}{October 2025 -- 2026}
+KU Leuven, Belgium, Declarative Languages and Artificial Intelligence, Prof. Bart Bogaerts\\
+Research on machine-checkable certification and automated reasoning at the intersection of formal methods and AI.
+\gap
+\entry{University Assistant}{}{March 2020 -- August 2025}
+Johannes Kepler University Linz, Austria, Formal Models and Verification, Prof. Armin Biere\\
+and Symbolic Artificial Intelligence, Prof. Martina Seidl\\
+Research in SAT solving and model checking; lecturer, teaching assistant, and bachelor's-thesis supervisor.
+
+\cvsection{Education}
+\entry{Johannes Kepler University Linz}{, Austria}{March 2020 -- August 2025}
+Ph.D. in Computer Science with Distinction\\
+Thesis: Deep Integration of SAT Solving and Model Checking\\
+Supervisors: Prof. Armin Biere, Prof. Martina Seidl
+\gap
+\entry{Karlsruhe Institute of Technology}{, Germany}{2018 -- 2020}
+M.Sc. in Computer Science\hfill\textbf{Best Thesis Award}\\
+Thesis: PASAR---Planning as Satisfiability with Abstraction Refinement\\
+Supervisors: Prof. Peter Sanders
+\gap
+\entry{Karlsruhe Institute of Technology}{, Germany}{2013 -- 2017}
+B.Sc. in Computer Science\\
+Thesis: Using an Algorithm Portfolio to Solve Sokoban\\
+Supervisors: Prof. Peter Sanders
+
+\cvsection{Industrial Collaboration}
+\entry{Intel Corporation}{}{Nov 2023 -- Present}
+Continued project on integrating hardware model checking certification into industrial workflows.
+\gap
+\entry{Woodpecker Technologies, Singapore}{}{2022 -- 2023}
+External consultant. Pre-silicon verification using symbolic formal methods.
+
+\cvsection{Career Breaks}
+\entry{Parental Leave}{}{February -- November 2022}
+
+\cvsection{Awards}
+\entry{CAV Distinguished Paper Award}{}{2026}
+38th International Conference on Computer Aided Verification\\
+for \textit{Liveness Proofs for Hardware Model Checking}
+\agap
+\entry{Fahiem Bacchus Award runner-up}{}{2026}
+Awarded by the SAT Association for outstanding PhD thesis in the field of satisfiability
+\agap
+\entry{Heinz Zemanek Award runner-up}{}{2026}
+Austrian Computer Society (OCG) award for outstanding PhD theses in computer science
+\agap
+\entry{CAV Distinguished Paper Award}{}{2025}
+37th International Conference on Computer Aided Verification\\
+for \textit{Introducing Certificates to the Hardware Model Checking Competition}
+\agap
+\entry{Third Place in Combinatorial Reconfiguration Challenge}{}{2022}
+CoRe Challenge 2022, Virtual
+\agap
+\entry{Best Master's Thesis}{}{2020}
+Karlsruhe Institute of Technology, Germany
+\agap
+\entry{First Prize (Partial Gold Medal)}{}{2019}
+The Sparkle Planning Challenge, ICAPS, Berkeley, USA
+
+\newpage
+\cvsection{Community and Project Leadership}
+\textbf{Hardware Model Checking Competition:} organizer: 2020 -- 2027;\\
+lead the introduction of mandatory certification used since 2024.\gap
+\textbf{SAT Competition:} organizer: 2020, 2021; co-author of the 2020 journal report in \textit{Artificial Intelligence}.\gap
+\textbf{Reviewer:} SAT (2022, 2024, 2025); SoCS (2022); TACAS (2023, 2025); SEFM (2024); iFM (2024); Journal of Artificial Intelligence (2025--2026); ISEDA (2026); IJCAI (2026); Journal of Combinatorial Theory, Series A (2026); TACAS Artifact Evaluation (2026).
+
+\cvsection{Teaching \& Supervision}
+\textbf{Lecturer / guest lecturer:} Model Checking and Debugging, JKU (2024); SAT Solving, KUL (2026); Formal Methods for AI, Leiden University (2026).\par
+\textbf{Master's-thesis committees:} Integrating Graph Generation Algorithms into Large Language Models, KUL 2026; Diverse Explanations of Unsatisfiability, KUL 2026; Longest Cycles with few Chords in 3-Connected Graphs, KUL 2026.\par
+\textbf{Bachelor's-thesis supervision:} Certifying Constraints from Hardware Designs, Leiden University (2026); Ternary Simulation for IC3 Model Checking, JKU (2024).\par
+\textbf{Teaching assistant, JKU (2020--2024):} hands-on bachelor's and master's courses in Model Checking, Formal Models, Logic, SAT Solving, Practical Work in AI, and Computational Logics for AI.\par
+\textbf{Teaching assistant, KIT:} Theoretical Foundations of Informatics (2015--2019) and Algorithms for Planar Graphs (2018).
+
+\cvsection{Selected Open-Source Software}
+\begin{tabular}{@{}l@{\quad}l@{}}
+\href{https://github.com/Froleyks/certifaiger}{\textbf{Certifaiger}} & competition-adopted bit-level certificate checker\\
+\href{https://github.com/arminbiere/cadical}{\textbf{CaDiCaL}} & award-winning incremental SAT solver\\
+\href{https://github.com/Froleyks/voiraig}{\textbf{Voiraig}} & certifying model checker\\
+\href{https://github.com/Froleyks/cerbtora}{\textbf{Cerbtora}} & word-level certificate checker\\
+\href{https://github.com/arminbiere/cadiback}{\textbf{CadiBack}} & high-performance backbone extractor
+\end{tabular}
+
+\cvsection{Research Visits}
+\entry{Prof. Mingshuai Chen}{, Zhejiang University}{August 2026}
+\entry{Dr. Adrián Rebola Pardo}{, TU Vienna}{May 2026}
+\entry{Prof. Matti Järvisalo}{, University of Helsinki}{November 2025}
+\entry{Prof. Bart Bogaerts}{, KU Leuven}{July 2025}
+\entry{Prof. Joost-Pieter Katoen}{, RWTH Aachen}{June 2024}
+
+\cvsection{Skills}
+\textbf{Programming Languages:} C++, Python\\
+\textbf{Languages:} German (native), English (fluent)
+
+\cvsection{Contacts for References}
+\textbf{Prof. Bart Bogaerts}, KU Leuven, Belgium. \texttt{bart.bogaerts@kuleuven.be}\gap
+\textbf{Prof. Armin Biere}, University of Freiburg, Germany. \texttt{biere@cs.uni-freiburg.de}\gap
+\textbf{Prof. Martina Seidl}, Johannes Kepler University Linz, Austria. \texttt{martina.seidl@jku.at}
+
+\newpage
+\cvsection{Publications}
+\begin{pubs}
+\item \me, Emily Yu, Bart Bogaerts, Armin Biere, and Keijo Heljanko. \textit{Liveness Proofs for Hardware Model Checking}. International Conference on Computer Aided Verification (CAV), 2026.\\ \textbf{Distinguished Paper Award}
+\item Florian Pollitt, Mathias Fleury, Katalin Fazekas, \me, André Schidler, Dominik Schreiber, and Armin Biere. \textit{CaDiCaL 3.0: Proofs, Algorithms, Implied Literals, and Robust Scheduling}. Theory and Applications of Satisfiability Testing (SAT), 2026.
+\item \me{} and Emily Yu. \textit{Hardware Model Checking Certification with Certifaiger and Cerbtora}. International Joint Conference on Automated Reasoning (IJCAR), 2026.
+\item Armin Biere, Katalin Fazekas, Mathias Fleury, \me, and Florian Pollitt. \textit{Clausal Equivalence Checking}. Journal manuscript under review.
+\item \me, Emily Yu, Armin Biere, and Keijo Heljanko. \textit{Certifying Constraints in Hardware Model Checking}. International Symposium on Formal Methods (FM), 2026.
+\item \me, Emily Yu, Mathias Preiner, Armin Biere, and Keijo Heljanko. \textit{Introducing Certificates to the Hardware Model Checking Competition}. International Conference on Computer Aided Verification (CAV), 2025.\\ \textbf{Distinguished Paper Award}
+\item Armin Biere, Tobias Faller, Katalin Fazekas, Mathias Fleury, \me, and Florian Pollitt. \textit{CaDiCaL 2.0}. International Conference on Computer Aided Verification (CAV), 2024.
+\item Armin Biere, Katalin Fazekas, Mathias Fleury, and \me. \textit{Clausal Equivalence Sweeping}. Formal Methods in Computer-Aided Design (FMCAD), 2024.
+\item Armin Biere, \me, and Mathias Preiner. \textit{Hardware Model Checking Competition 2024}. Formal Methods in Computer-Aided Design (FMCAD), 2024.
+\item Armin Biere, Katalin Fazekas, Mathias Fleury, and \me. \textit{Clausal Congruence Closure}. Theory and Applications of Satisfiability Testing (SAT), 2024.
+\item \me, Emily Yu, Armin Biere, and Keijo Heljanko. \textit{Certifying Phase Abstraction}. International Joint Conference on Automated Reasoning (IJCAR), 2024.
+\item \me, Emily Yu, and Armin Biere. \textit{Ternary Simulation as Abstract Interpretation}. Methoden und Beschreibungssprachen zur Modellierung und Verifikation von Schaltungen und Systemen (MBMV), 2024.
+\item Armin Biere, \me, and Wenxi Wang. \textit{CadiBack: Extracting Backbones with CaDiCaL}. Theory and Applications of Satisfiability Testing (SAT), 2023.
+\item Armin Biere, Mathias Fleury, \me, and Marijn JH Heule. \textit{The SAT Museum}. Pragmatics of SAT, 2023.
+\item \me, Emily Yu, and Armin Biere. \textit{BIG Backbones}. Formal Methods in Computer-Aided Design (FMCAD), 2023.
+\item Emily Yu, \me, Armin Biere, and Keijo Heljanko. \textit{Towards Compositional Hardware Model Checking Certification}. Formal Methods in Computer-Aided Design (FMCAD), 2023.
+\item Emily Yu, \me, Armin Biere, and Keijo Heljanko. \textit{Stratified Certification for K-Induction}. Formal Methods in Computer-Aided Design (FMCAD), 2022.
+\item \me{} and Armin Biere. \textit{Single Clause Assumption without Activation Literals to Speed-up IC3}. Formal Methods in Computer-Aided Design (FMCAD), 2021.
+\item Tomáš Balyo and \me. \textit{AI Assisted Design of Sokoban Puzzles Using Automated Planning}. International Conference on ArtsIT, Interactivity and Game Creation, 2021.
+\item \me, Marijn Heule, Markus Iser, Matti Järvisalo, and Martin Suda. \textit{SAT Competition 2020}. Artificial Intelligence, 2021.
+\item \me, Tomáš Balyo, and Dominik Schreiber. \textit{PASAR---Planning as Satisfiability with Abstraction Refinement}. International Symposium on Combinatorial Search (SoCS), 2019.
+\item \me{} and Tomáš Balyo. \textit{Using an Algorithm Portfolio to Solve Sokoban}. International Symposium on Combinatorial Search (SoCS), 2017.
+\end{pubs}
+
+\cvsection{Technical Reports and Competition Proceedings}
+\begin{pubs}
+\item Armin Biere, Tobias Faller, Katalin Fazekas, Mathias Fleury, \me, Florian Pollitt, and André Schidler. \textit{CaDiCaL, IsaSAT and Kissat Entering the SAT Competition 2025}. SAT Competition 2025.
+\item \me, Emily Yu, and Armin Biere. \textit{Challenging Certificates from Model Checking}. SAT Competition 2025.
+\item Armin Biere, Tobias Faller, Katalin Fazekas, Mathias Fleury, \me, and Florian Pollitt. \textit{Hardware Equivalence Checking Problems Submitted to the SAT Competition 2024}. SAT Competition 2024.
+\item Armin Biere, Tobias Faller, Katalin Fazekas, Mathias Fleury, \me, and Florian Pollitt. \textit{CaDiCaL, Gimsatul, IsaSAT and Kissat Entering the SAT Competition 2024}. SAT Competition 2024.
+\item \me, Emily Yu, and Armin Biere. \textit{ReconfAIGERation entering Core Challenge 2022}. CoRe Challenge 2022.
+\item \me, Emily Yu, and Armin Biere. \textit{Unique Reconfiguration Sequence}. SAT Competition 2022.
+\item Emily Yu, \me, Armin Biere, and Mathias Fleury. \textit{Hardware Model Checking Certificates}. SAT Competition 2022.
+\item Tomáš Balyo, \me, Marijn JH Heule, Markus Iser, Matti Järvisalo, and Martin Suda. \textit{Proceedings of SAT Competition 2020: Solver and Benchmark Descriptions}. 2020.
+\item \me, Tomáš Balyo, and Dominik Schreiber. \textit{PASAR Entering the Sparkle Planning Challenge 2019}. Sparkle Planning Challenge 2019.
+\end{pubs}
+\end{document}
